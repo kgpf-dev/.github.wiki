@@ -56,7 +56,7 @@ use future functionality today).
 *References*
 
 - [PEP 483 – Type hints](https://www.python.org/dev/peps/pep-0483/)
-- [PEP 563 – Postponed Evaluation of Annotations](https://peps.python.org/pep-0563/)### ## # 
+- [PEP 563 – Postponed Evaluation of Annotations](https://peps.python.org/pep-0563/)
 
 ### Design patterns & OOP
 
