@@ -1,1 +1,0 @@
-# Guidelines on issue tracker submissions
